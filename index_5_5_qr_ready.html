@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Benjamin Ruby &ndash; Thermodynamic Epistemologist, Independent Researcher &amp; Commercial Operations</title>
+  <meta
+    name="description"
+    content="Benjamin Ruby is a Thermodynamic Epistemologist and independent researcher in computational cognitive science, philosophy of mind, and analytic epistemology, and a commercial operations manager in Columbus, Ohio. Archive includes OpenNeuro ds004917 residual cost hysteresis research."
+  />
+  <link rel="canonical" href="https://benjaminruby.com/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Benjamin Ruby",
+    "url": "https://benjaminruby.com/",
+    "identifier": "https://orcid.org/0009-0005-4568-8800",
+    "jobTitle": [
+      "Thermodynamic Epistemologist",
+      "Independent Researcher",
+      "Commercial Operations Manager"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Columbus",
+      "addressRegion": "OH",
+      "addressCountry": "US"
+    },
+    "sameAs": [
+      "https://orcid.org/0009-0005-4568-8800",
+      "https://github.com/benrubixcubed",
+      "https://philpeople.org/profiles/ben-ruby"
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #07090d;
+      --surface: #0e1218;
+      --surface-elevated: #151b24;
+      --text: #eef2f7;
+      --muted: #9aa7b8;
+      --border: #232c3a;
+      --border-strong: #344154;
+      --accent: #56b2e6;
+      --accent-hover: #86cbf2;
+      --accent-soft: rgba(86, 178, 230, 0.14);
+      --warm: #e58346;
+      --warm-soft: rgba(229, 131, 70, 0.15);
+      --radius: 16px;
+      --max-w: 980px;
+      --font-serif: "Newsreader", Georgia, Cambria, "Times New Roman", serif;
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.62;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { color: var(--accent-hover); text-decoration: underline; }
+    code {
+      font-family: var(--font-mono);
+      font-size: 0.86em;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 1px 6px;
+      border-radius: 5px;
+      color: var(--accent-hover);
+    }
+    .container { max-width: var(--max-w); margin: 0 auto; padding: 28px 20px 76px; }
+    header.hero, section.card-section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 32px;
+      margin-bottom: 24px;
+    }
+    h1, h2, h3, h4 { font-family: var(--font-serif); margin-top: 0; color: var(--text); }
+    h1 { font-size: clamp(2rem, 4vw, 2.75rem); margin-bottom: 6px; line-height: 1.15; }
+    h2 { font-size: 1.55rem; margin-bottom: 10px; line-height: 1.25; }
+    .role-line {
+      font-family: var(--font-mono);
+      font-size: 0.84rem;
+      color: var(--warm);
+      margin-bottom: 14px;
+      letter-spacing: 0.02em;
+    }
+    .bio-copy {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+    .meta-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      font-size: 0.85rem;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    .tour-bar, .pushback-box, .return-hook-strip, .pocket-receipt, .sob-story-card, .cashapp-box, .lab-panel {
+      margin-top: 16px;
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 16px 18px;
+      background: var(--surface-elevated);
+    }
+    .tour-header, .pocket-receipt-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .tour-title, .pocket-receipt-title {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+    }
+    .tour-progress-label {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--warm);
+      font-weight: 600;
+    }
+    .tour-modes, .filter-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .tour-mode-btn, .filter-btn, .cite-btn, .action-btn {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-block;
+    }
+    .tour-mode-btn.active, .filter-btn.active, .action-btn {
+      background: var(--warm);
+      border-color: var(--warm);
+      color: #ffffff;
+    }
+    .tour-steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 8px;
+    }
+    .tour-step-link {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      padding: 9px 11px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.82rem;
+    }
+    .tour-step-link.visited {
+      border-color: rgba(86, 178, 230, 0.45);
+      background: rgba(86, 178, 230, 0.08);
+    }
+    .tour-step-link strong { color: var(--accent-hover); font-size: 0.84rem; }
+    .lab-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-top: 12px;
+    }
+    .lab-panel { margin-top: 0; }
+    .slider-row { margin: 10px 0 12px; }
+    .slider-row label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.84rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    input[type="range"] { width: 100%; accent-color: var(--warm); cursor: pointer; }
+    .metric-readout {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .metric-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 8px 10px;
+    }
+    .metric-label { font-size: 0.72rem; color: var(--muted); text-transform: uppercase; }
+    .metric-val { font-family: var(--font-mono); font-size: 0.92rem; font-weight: 700; color: var(--accent-hover); }
+    .works-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 12px;
+    }
+    .work-card {
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .work-tag {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--warm);
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+    .work-title { margin: 2px 0 4px; font-size: 1rem; font-weight: 700; color: var(--text); }
+    .work-meta { font-size: 0.8rem; color: var(--muted); }
+    .pushback-item { border-top: 1px dashed var(--border); padding: 10px 0; }
+    .pushback-item:first-of-type { border-top: none; padding-top: 4px; }
+    .pushback-q { font-weight: 700; font-size: 0.9rem; color: var(--accent-hover); margin-bottom: 4px; }
+    .pushback-a { margin: 0; font-size: 0.86rem; color: var(--muted); }
+    .return-hook-strip {
+      border-color: rgba(86, 178, 230, 0.35);
+      background: linear-gradient(135deg, rgba(86, 178, 230, 0.1) 0%, rgba(229, 131, 70, 0.1) 100%);
+    }
+    .return-hook-list { margin: 6px 0 0; padding-left: 18px; color: var(--muted); font-size: 0.86rem; }
+    .return-hook-list li { margin-bottom: 4px; }
+    .mapper-questions {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .mapper-q {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+    }
+    .mapper-q label { display: block; font-size: 0.82rem; font-weight: 700; margin-bottom: 6px; }
+    .mapper-q select {
+      width: 100%;
+      padding: 7px 9px;
+      border-radius: 7px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-elevated);
+      color: var(--text);
+    }
+    .support-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-top: 12px;
+      align-items: start;
+    }
+    .sob-story-card { margin-top: 0; border-left: 3px solid var(--warm); }
+    .cashapp-box { margin-top: 0; }
+    .sob-story-card h3, .cashapp-box h3 { margin: 0 0 8px; font-size: 1.04rem; color: var(--accent-hover); }
+    .sob-story-card p { margin: 0 0 10px; font-size: 0.9rem; color: var(--text); line-height: 1.62; }
+    .sob-story-card p:last-child { margin-bottom: 0; }
+    .cashapp-tag {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--warm);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 8px;
+      margin: 6px 0 10px;
+    }
+    .cashapp-note { margin: 0 0 12px; font-size: 0.86rem; color: var(--muted); line-height: 1.55; }
+    .cashapp-qr-frame {
+      margin: 0 0 12px;
+      padding: 10px;
+      border-radius: 10px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      max-width: 220px;
+    }
+    .cashapp-qr-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+    }
+    .site-footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.82rem;
+      padding-top: 8px;
+    }
+    .toast-banner {
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      transform: translateX(-50%);
+      background: #eef2f7;
+      color: #07090d;
+      padding: 8px 15px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.18s ease;
+      z-index: 50;
+    }
+    .toast-banner.visible { opacity: 1; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero" id="top-hero">
+      <div class="role-line">Thermodynamic Epistemologist &middot; Independent Researcher &middot; Commercial Operations</div>
+      <h1>Benjamin Ruby</h1>
+      <p class="bio-copy">
+        Thermodynamic Epistemologist and independent researcher working across active inference, cognitive cost, philosophy of mind, and analytic epistemology, and a commercial operations manager based in Columbus, Ohio.
+      </p>
+      <div class="meta-links">
+        <a href="https://orcid.org/0009-0005-4568-8800" target="_blank" rel="noopener noreferrer">ORCID: 0009-0005-4568-8800</a>
+        <a href="https://github.com/benrubixcubed" target="_blank" rel="noopener noreferrer">GitHub (@benrubixcubed)</a>
+        <a href="https://philpeople.org/profiles/ben-ruby" target="_blank" rel="noopener noreferrer">PhilPeople</a>
+        <a href="https://doi.org/10.6084/m9.figshare.35233324" target="_blank" rel="noopener noreferrer">ds004917 DOI</a>
+      </div>
+
+      <div class="tour-bar" id="guided-tour-bar" aria-label="Guided 2-Minute Tour">
+        <div class="tour-header">
+          <span class="tour-title">Guided Tour &middot; Saved Progress</span>
+          <span class="tour-progress-label" id="tour-progress-label">0 / 3 stops checked</span>
+        </div>
+        <div class="tour-modes" role="group" aria-label="Select tour track">
+          <button type="button" class="tour-mode-btn active" data-tour="empirical">Empirical &amp; Methods</button>
+          <button type="button" class="tour-mode-btn" data-tour="epistemic">Debate &amp; Stance</button>
+          <button type="button" class="tour-mode-btn" data-tour="operations">Field &amp; Operations</button>
+        </div>
+        <div class="tour-steps" id="tour-steps-container"></div>
+      </div>
+    </header>
+
+    <main>
+      <section class="card-section" id="interactive-lab">
+        <h2>Interactive TSSM &amp; ds004917 Sweep Inspector</h2>
+        <p style="color:var(--muted);margin-bottom:14px;">
+          Explore how residual cost load shapes modeled precision alongside the 9-point decay sweep (&delta; &isin; [0.10, 0.90]) across <code>OpenNeuro ds004917</code> (3,318 post-warmup trials; fMRI <code>n_obs = 608</code>, EEG-TMS <code>n_obs = 2,710</code>).
+        </p>
+        <div class="lab-grid">
+          <div class="lab-panel">
+            <h3 style="font-size:1rem;">TSSM Cost &rarr; Precision Curve</h3>
+            <div class="slider-row">
+              <label for="cost-slider"><span>Residual Cost Load (C)</span><span id="cost-val-display">0.45</span></label>
+              <input id="cost-slider" type="range" min="0" max="1" step="0.05" value="0.45" />
+            </div>
+            <div class="metric-readout">
+              <div class="metric-box">
+                <div class="metric-label">Effective Precision</div>
+                <div class="metric-val" id="tssm-precision-out">0.64</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-label">Regime Readout</div>
+                <div class="metric-val" id="tssm-regime-out">Balanced</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lab-panel">
+            <h3 style="font-size:1rem;">ds004917 Decay Sweep (&delta;)</h3>
+            <div class="slider-row">
+              <label for="delta-slider"><span>Recovery Decay (&delta;)</span><span id="delta-val-display">0.40</span></label>
+              <input id="delta-slider" type="range" min="0.1" max="0.9" step="0.1" value="0.4" />
+            </div>
+            <div class="metric-readout">
+              <div class="metric-box">
+                <div class="metric-label">fMRI Cohort (n=608)</div>
+                <div class="metric-val" id="fmri-readout">Post-crossover</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-label">EEG-TMS (n=2,710)</div>
+                <div class="metric-val" id="eeg-readout">&sigma;&sup2; = 0.0000</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card-section" id="works-archive">
+        <h2>Selected Works &amp; Archive</h2>
+        <div class="filter-row" role="group" aria-label="Filter works">
+          <button type="button" class="filter-btn active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="empirical">Empirical</button>
+          <button type="button" class="filter-btn" data-filter="epistemology">Epistemology</button>
+          <button type="button" class="filter-btn" data-filter="tssm">TSSM &amp; Code</button>
+        </div>
+        <div class="works-list" id="works-list-container"></div>
+      </section>
+
+      <section class="card-section" id="research-section">
+        <h2>Pushbacks &amp; What&rsquo;s Next</h2>
+        <div class="pushback-box" id="pushback-log">
+          <h3>Common Pushbacks &amp; Direct Replies</h3>
+          <div class="pushback-item">
+            <div class="pushback-q">&ldquo;Isn&rsquo;t &lsquo;metabolic cost&rsquo; or &lsquo;thermodynamic&rsquo; just a metaphor here?&rdquo;</div>
+            <p class="pushback-a">
+              TSSM uses state-space thresholds and precision parameters to model bounded resources and phase shifts, anchored to measurable timing, choice, and mixed-effects variance rather than metaphor alone.
+            </p>
+          </div>
+          <div class="pushback-item">
+            <div class="pushback-q">&ldquo;Why do fMRI and EEG-TMS diverge after &delta; &approx; 0.35 in ds004917?&rdquo;</div>
+            <p class="pushback-a">
+              The cohorts differ in sample size, trial counts, measurement modality, and variance behavior (EEG-TMS sits on the zero random-intercept boundary <code>&sigma;&sup2; = 0.0000</code> through <code>&delta; = 0.80</code> before lifting off at <code>0.90</code>).
+            </p>
+          </div>
+          <div class="pushback-item">
+            <div class="pushback-q">&ldquo;Does suspending judgment always make someone more rational?&rdquo;</div>
+            <p class="pushback-a">
+              No. Holding multiple hypotheses open or debating nuance takes real time and bandwidth; when stakes are immediate or resources are thin, committing or stepping out of low-value friction can be more practical.
+            </p>
+          </div>
+        </div>
+
+        <div class="return-hook-strip" id="return-later-hook">
+          <h3>What Changed Recently &amp; What to Check Back On</h3>
+          <ul class="return-hook-list">
+            <li><strong>Dec 5, 2026:</strong> Added the 9-point decay sweep (&delta; &isin; [0.10, 0.90]) and Figure 2 plot for <code>OpenNeuro ds004917</code> (DOI: <code>10.6084/m9.figshare.35233324</code>).</li>
+            <li><strong>Next Up to Watch:</strong> Robustness checks across alternative warmup cutoffs (<code>trial_num &gt; 3</code> and <code>&gt; 10</code>), random-slope covariance checks, and TSSM extensions for energy-regulated inference regimes.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="card-section" id="stance-section">
+        <h2 id="doxastic-mapper-heading">Stance Check &amp; Pocket Takeaway Receipt</h2>
+        <div class="mapper-questions">
+          <div class="mapper-q">
+            <label for="q-evidence">When evidence is thin:</label>
+            <select id="q-evidence">
+              <option value="suspend">Weigh arguments and hold off on calling it settled</option>
+              <option value="reject">Push back and reject the claim</option>
+              <option value="unformed">Have not formed a clear position yet</option>
+              <option value="indifferent">Low priority or not worth the friction</option>
+            </select>
+          </div>
+          <div class="mapper-q">
+            <label for="q-load">Current workload or shift pace:</label>
+            <select id="q-load">
+              <option value="moderate">Normal &ndash; room to think things through</option>
+              <option value="high">Heavy &ndash; long shifts or stacked demands</option>
+              <option value="low">Light &ndash; unhurried pace</option>
+            </select>
+          </div>
+        </div>
+        <div id="doxastic-result"></div>
+      </section>
+
+      <section class="card-section" id="support-cashapp-section" aria-labelledby="support-cashapp-heading">
+        <h2 id="support-cashapp-heading">Holding the Line &amp; Direct Support</h2>
+        <div class="support-grid">
+          <div class="sob-story-card">
+            <h3>What It Actually Takes Behind the Scenes</h3>
+            <p>
+              Most people only see finished notes, code, or a quiet post online. They do not see the early alarms, the late nights after the house settles, or the stretch of keeping three kids and a newborn cared for while every bill and hour has to be accounted for.
+            </p>
+            <p>
+              When money gets tight and sleep runs short, there is no cushion for wasted motion. You push through heavy shifts, keep promises at home, and still try to finish honest research and build things that hold up under scrutiny, even when the margin is razor thin.
+            </p>
+            <p>
+              If this work has helped you think clearer, sparked a useful debate, or gave you something real to chew on, direct support goes straight toward keeping the lights on, the kids covered, and the work moving forward.
+            </p>
+          </div>
+          <div class="cashapp-box" id="cash-app-box">
+            <h3>Cash App Support</h3>
+            <div class="cashapp-tag" id="cashapp-handle-display">$benrubixcubed</div>
+            <p class="cashapp-note">
+              Send directly to <strong>$benrubixcubed</strong> on Cash App or scan the QR code below. Even small amounts help bridge tight weeks without taking away from family time.
+            </p>
+            <div class="cashapp-qr-frame">
+              <a href="https://cash.app/$benrubixcubed" target="_blank" rel="noopener noreferrer" aria-label="Open Cash App for $benrubixcubed">
+                <img src="41964.png" alt="Cash App QR code for Benjamin Ruby ($benrubixcubed)" />
+              </a>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+              <a class="action-btn" href="https://cash.app/$benrubixcubed" target="_blank" rel="noopener noreferrer">Open Cash App ($benrubixcubed)</a>
+              <button type="button" class="cite-btn" id="copy-cashapp-btn">Copy $benrubixcubed</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      Benjamin Ruby &middot; Columbus, Ohio &middot; <a href="https://benjaminruby.com/">benjaminruby.com</a>
+    </footer>
+  </div>
+
+  <div class="toast-banner" id="toast-banner" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      const toastEl = document.getElementById('toast-banner');
+      let toastTimer = null;
+      function showToast(msg) {
+        if (!toastEl) return;
+        toastEl.textContent = msg;
+        toastEl.classList.add('visible');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove('visible'), 2000);
+      }
+
+      // 1. LocalStorage-backed Guided Tour
+      const STORAGE_KEY = 'br_tour_visited_v1';
+      let initialVisited = [];
+      try {
+        const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+        if (Array.isArray(saved)) initialVisited = saved;
+      } catch (_) {}
+      const visitedTourIds = new Set(initialVisited);
+
+      const tourTracks = {
+        empirical: [
+          { id: 'emp-1', title: '1. Sweep Inspector', desc: 'Check ds004917 sample & δ ≈ 0.35 crossover', href: '#interactive-lab' },
+          { id: 'emp-2', title: '2. Pushback Replies', desc: 'Inspect modality & zero-boundary variance notes', href: '#pushback-log' },
+          { id: 'emp-3', title: '3. Next Robustness Checks', desc: 'See upcoming warmup cutoffs & TSSM work', href: '#return-later-hook' }
+        ],
+        epistemic: [
+          { id: 'epi-1', title: '1. Pick Stance & Pace', desc: 'Select evidence reaction & shift workload', href: '#doxastic-mapper-heading' },
+          { id: 'epi-2', title: '2. Pocket Receipt', desc: 'Copy a clean summary for notes or threads', href: '#doxastic-result' },
+          { id: 'epi-3', title: '3. Doubt & Trade-Offs', desc: 'Read reply on when suspension has real cost', href: '#pushback-log' }
+        ],
+        operations: [
+          { id: 'ops-1', title: '1. TSSM Cost Curve', desc: 'Test how cost load shapes precision', href: '#cost-slider' },
+          { id: 'ops-2', title: '2. Behind the Scenes', desc: 'Read shift & family realities beside Cash App', href: '#support-cashapp-section' },
+          { id: 'ops-3', title: '3. Return Checkpoints', desc: 'Bookmark upcoming repo & preprint updates', href: '#return-later-hook' }
+        ]
+      };
+
+      const tourModeBtns = document.querySelectorAll('.tour-mode-btn');
+      const tourStepsContainer = document.getElementById('tour-steps-container');
+      const tourProgressLabel = document.getElementById('tour-progress-label');
+      let activeTourKey = 'empirical';
+
+      function persistVisited() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(Array.from(visitedTourIds)));
+        } catch (_) {}
+      }
+
+      function renderTour() {
+        if (!tourStepsContainer) return;
+        const steps = tourTracks[activeTourKey] || tourTracks.empirical;
+        tourStepsContainer.innerHTML = steps.map((st) => {
+          const done = visitedTourIds.has(st.id);
+          return `<a class="tour-step-link${done ? ' visited' : ''}" href="${st.href}" data-tour-id="${st.id}">
+            <strong>${st.title}${done ? ' ✓' : ''}</strong>
+            <span style="color:var(--muted);font-size:0.78rem;">${st.desc}</span>
+          </a>`;
+        }).join('');
+        const count = steps.filter((s) => visitedTourIds.has(s.id)).length;
+        if (tourProgressLabel) tourProgressLabel.textContent = `${count} / ${steps.length} stops checked`;
+        tourStepsContainer.querySelectorAll('.tour-step-link').forEach((link) => {
+          link.addEventListener('click', () => {
+            const tid = link.getAttribute('data-tour-id');
+            if (tid) {
+              visitedTourIds.add(tid);
+              persistVisited();
+              renderTour();
+            }
+          });
+        });
+      }
+
+      tourModeBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const key = btn.getAttribute('data-tour');
+          if (key && tourTracks[key]) {
+            activeTourKey = key;
+            tourModeBtns.forEach((b) => b.classList.toggle('active', b === btn));
+            renderTour();
+          }
+        });
+      });
+      renderTour();
+
+      // 2. Interactive TSSM & ds004917 Sweep Inspector
+      const costSlider = document.getElementById('cost-slider');
+      const costValDisp = document.getElementById('cost-val-display');
+      const precOut = document.getElementById('tssm-precision-out');
+      const regOut = document.getElementById('tssm-regime-out');
+
+      function updateTssm() {
+        if (!costSlider) return;
+        const c = parseFloat(costSlider.value) || 0;
+        const prec = Math.max(0.05, 1 / (1 + 1.25 * c * c));
+        if (costValDisp) costValDisp.textContent = c.toFixed(2);
+        if (precOut) precOut.textContent = prec.toFixed(2);
+        if (regOut) {
+          if (c < 0.35) regOut.textContent = 'High Gain';
+          else if (c <= 0.65) regOut.textContent = 'Balanced';
+          else regOut.textContent = 'Constrained';
+        }
+      }
+      if (costSlider) costSlider.addEventListener('input', updateTssm);
+      updateTssm();
+
+      const deltaSlider = document.getElementById('delta-slider');
+      const deltaValDisp = document.getElementById('delta-val-display');
+      const fmriOut = document.getElementById('fmri-readout');
+      const eegOut = document.getElementById('eeg-readout');
+
+      function updateDelta() {
+        if (!deltaSlider) return;
+        const d = parseFloat(deltaSlider.value) || 0.4;
+        if (deltaValDisp) deltaValDisp.textContent = d.toFixed(2);
+        if (fmriOut) {
+          fmriOut.textContent = d < 0.35 ? 'Pre-crossover' : d === 0.4 ? 'Near δ ≈ 0.35 shift' : 'Post-crossover';
+        }
+        if (eegOut) {
+          eegOut.textContent = d >= 0.9 ? 'Boundary lift-off' : 'σ² = 0.0000';
+        }
+      }
+      if (deltaSlider) deltaSlider.addEventListener('input', updateDelta);
+      updateDelta();
+
+      // 3. Filterable Works Archive
+      const worksData = [
+        {
+          cat: 'empirical',
+          tag: 'Empirical · Dec 2026',
+          title: 'Decay Sensitivity of Residual Cost Hysteresis in OpenNeuro ds004917',
+          meta: 'DOI: 10.6084/m9.figshare.35233324 · fMRI & EEG-TMS cohorts',
+          url: 'https://doi.org/10.6084/m9.figshare.35233324'
+        },
+        {
+          cat: 'tssm',
+          tag: 'TSSM & Simulation',
+          title: 'tssm-fcabp-experiment & Thermodynamic State-Space Framework',
+          meta: 'GitHub (@benrubixcubed) · Active inference & precision dynamics',
+          url: 'https://github.com/benrubixcubed'
+        },
+        {
+          cat: 'epistemology',
+          tag: 'Analytic Epistemology',
+          title: 'Doxastic States, Epistemic Parity & The Agnostic’s Wager',
+          meta: 'PhilPeople profile & open-access preprints',
+          url: 'https://philpeople.org/profiles/ben-ruby'
+        }
+      ];
+
+      const worksContainer = document.getElementById('works-list-container');
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      let currentFilter = 'all';
+
+      function renderWorks() {
+        if (!worksContainer) return;
+        const items = currentFilter === 'all' ? worksData : worksData.filter((w) => w.cat === currentFilter);
+        worksContainer.innerHTML = items.map((w) => `
+          <article class="work-card">
+            <div>
+              <div class="work-tag">${w.tag}</div>
+              <div class="work-title">${w.title}</div>
+              <div class="work-meta">${w.meta}</div>
+            </div>
+            <div><a href="${w.url}" target="_blank" rel="noopener noreferrer">Open record &rarr;</a></div>
+          </article>
+        `).join('');
+      }
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const f = btn.getAttribute('data-filter');
+          if (f) {
+            currentFilter = f;
+            filterBtns.forEach((b) => b.classList.toggle('active', b === btn));
+            renderWorks();
+          }
+        });
+      });
+      renderWorks();
+
+      // 4. Pocket Takeaway Receipt
+      const qEv = document.getElementById('q-evidence');
+      const qLoad = document.getElementById('q-load');
+      const doxResult = document.getElementById('doxastic-result');
+
+      function updateReceipt() {
+        if (!qEv || !qLoad || !doxResult) return;
+        const ev = qEv.value;
+        const load = qLoad.value;
+        const stanceMap = {
+          suspend: { name: 'Engaged Agnosticism', next: 'Compare The Agnostic’s Wager against high-load decision costs.' },
+          reject: { name: 'Explicit Rejection / Counter-Claim', next: 'Test whether high cost load locks in premature certainty.' },
+          unformed: { name: 'Uninstantiated / Open Question', next: 'Check whether the claim matters to your current tasks.' },
+          indifferent: { name: 'Cost-Saving Opt-Out', next: 'Treat low-friction disengagement as a deliberate resource bound.' }
+        };
+        const paceLabel = load === 'high' ? 'Heavy workload' : load === 'low' ? 'Light pace' : 'Normal pace';
+        const info = stanceMap[ev] || stanceMap.suspend;
+        const receiptText = `Pocket Takeaway Receipt — Stance: ${info.name} | Pace: ${paceLabel} | Next: ${info.next}`;
+
+        doxResult.innerHTML = `
+          <div class="pocket-receipt">
+            <div class="pocket-receipt-head">
+              <span class="pocket-receipt-title">Pocket Takeaway Receipt</span>
+              <button type="button" class="cite-btn" id="copy-pocket-btn">Copy Receipt</button>
+            </div>
+            <div><strong>Stance:</strong> ${info.name} &middot; <strong>Pace:</strong> ${paceLabel}</div>
+            <div style="color:var(--muted);margin-top:4px;"><strong>Takeaway:</strong> ${info.next}</div>
+          </div>
+        `;
+
+        const copyBtn = document.getElementById('copy-pocket-btn');
+        if (copyBtn) {
+          copyBtn.addEventListener('click', () => {
+            const done = () => {
+              copyBtn.textContent = 'Copied!';
+              showToast('Copied pocket takeaway receipt');
+              setTimeout(() => { copyBtn.textContent = 'Copy Receipt'; }, 1500);
+            };
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(receiptText).then(done).catch(done);
+            } else {
+              done();
+            }
+          });
+        }
+      }
+
+      if (qEv) qEv.addEventListener('change', updateReceipt);
+      if (qLoad) qLoad.addEventListener('change', updateReceipt);
+      updateReceipt();
+
+      // 5. Cash App Copy Button
+      const copyCashBtn = document.getElementById('copy-cashapp-btn');
+      const cashHandleEl = document.getElementById('cashapp-handle-display');
+      if (copyCashBtn && cashHandleEl) {
+        copyCashBtn.addEventListener('click', () => {
+          const textToCopy = cashHandleEl.textContent.trim();
+          const done = () => {
+            copyCashBtn.textContent = 'Copied!';
+            showToast('Copied $benrubixcubed');
+            setTimeout(() => { copyCashBtn.textContent = 'Copy $benrubixcubed'; }, 1500);
+          };
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(textToCopy).then(done).catch(done);
+          } else {
+            done();
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
